@@ -1,0 +1,47 @@
+.message-bubble {
+  max-width: 80%;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.user-message {
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.user-message .message-content {
+  background: var(--primary-blue);
+  color: var(--white);
+  padding: 1rem 1.5rem;
+  border-radius: 18px 18px 4px 18px;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+.ai-message {
+  align-self: flex-start;
+}
+
+.ai-message .message-content {
+  background: var(--white);
+  color: var(--dark-gray);
+  padding: 1rem 1.5rem;
+  border-radius: 18px 18px 18px 4px;
+  box-shadow: 0 2px 8px var(--shadow);
+  border-left: 4px solid var(--gold);
+}
+
+@media (max-width: 768px) {
+  .message-bubble {
+    max-width: 90%;
+  }
+}

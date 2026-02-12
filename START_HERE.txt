@@ -1,0 +1,137 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║                    🎉 WELCOME TO NYAYAAI! 🎉                  ║
+║                                                               ║
+║           India's AI Legal First-Aid System                   ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📚 QUICK START - 3 SIMPLE STEPS:
+
+1️⃣  INSTALL DEPENDENCIES
+   ─────────────────────────────────────────────────────────────
+   Option A: Double-click "setup.bat"
+   Option B: Open terminal and run: npm install
+
+
+2️⃣  START THE APPLICATION
+   ─────────────────────────────────────────────────────────────
+   In terminal, run: npm run dev
+   
+   Then open your browser to: http://localhost:5173
+
+
+3️⃣  EXPLORE THE APP
+   ─────────────────────────────────────────────────────────────
+   ✓ Home Page - See the hero section and features
+   ✓ Chat Page - Try the interactive chat interface
+   ✓ Demo Page - View pre-built legal scenarios
+   ✓ About Page - Learn about NyayaAI
+
+
+═══════════════════════════════════════════════════════════════
+
+📖 DOCUMENTATION GUIDE:
+
+START HERE:
+  → INDEX.md          - Complete documentation index
+  → QUICKSTART.md     - Detailed getting started guide
+  → CHECKLIST.md      - Step-by-step checklist
+
+LEARN MORE:
+  → README.md         - Project overview
+  → PROJECT_SUMMARY.md - Complete summary
+  → COMPONENTS.md     - Component documentation
+
+DESIGN & VISUAL:
+  → DESIGN.md         - Design specifications
+  → SHOWCASE.md       - Visual previews
+
+DEPLOYMENT:
+  → DEPLOYMENT.md     - Hosting and deployment guide
+
+
+═══════════════════════════════════════════════════════════════
+
+🎨 WHAT YOU GET:
+
+✅ Complete React + Vite application
+✅ 7 reusable components
+✅ 4 fully functional pages
+✅ Professional UI design
+✅ Responsive layout (mobile, tablet, desktop)
+✅ Modern color scheme (Blue, Gold, White)
+✅ Smooth animations and transitions
+✅ Comprehensive documentation
+
+
+═══════════════════════════════════════════════════════════════
+
+🔧 PROJECT STRUCTURE:
+
+NyayaAI/
+├── src/
+│   ├── components/     ← 7 reusable UI components
+│   ├── pages/          ← 4 main pages
+│   ├── App.jsx         ← Main app with routing
+│   └── main.jsx        ← React entry point
+│
+├── public/             ← Static assets
+├── Documentation/      ← 9 .md files
+└── Configuration       ← package.json, vite.config.js
+
+
+═══════════════════════════════════════════════════════════════
+
+💡 QUICK TIPS:
+
+• All components are in: src/components/
+• All pages are in: src/pages/
+• Change colors in: src/index.css
+• Modify content in respective page files
+• Each component has its own CSS file
+
+
+═══════════════════════════════════════════════════════════════
+
+🚀 NEXT STEPS:
+
+1. Run the application (npm run dev)
+2. Explore all pages
+3. Read COMPONENTS.md to understand structure
+4. Customize colors and content
+5. Add your backend integration
+6. Deploy to production (see DEPLOYMENT.md)
+
+
+═══════════════════════════════════════════════════════════════
+
+❓ NEED HELP?
+
+• Setup issues? → Check QUICKSTART.md
+• Component questions? → Read COMPONENTS.md
+• Design questions? → Check DESIGN.md
+• Deployment help? → See DEPLOYMENT.md
+
+
+═══════════════════════════════════════════════════════════════
+
+🎯 RECOMMENDED READING ORDER:
+
+1. This file (START_HERE.txt) ✓ You're here!
+2. INDEX.md - Documentation overview
+3. QUICKSTART.md - Getting started
+4. CHECKLIST.md - Follow step-by-step
+5. COMPONENTS.md - Learn the components
+6. DESIGN.md - Understand the design
+
+
+═══════════════════════════════════════════════════════════════
+
+                    🎉 HAPPY CODING! 🎉
+
+              Built with ❤️ for India's legal empowerment
+
+═══════════════════════════════════════════════════════════════
+
+Questions? Check INDEX.md for complete documentation navigation!

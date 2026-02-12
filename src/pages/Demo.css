@@ -1,0 +1,143 @@
+.demo-page {
+  flex: 1;
+  background: var(--light-gray);
+  padding: 2rem;
+}
+
+.demo-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.demo-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.demo-header h1 {
+  font-size: 2.5rem;
+  color: var(--primary-blue);
+  margin-bottom: 0.5rem;
+}
+
+.demo-header p {
+  font-size: 1.2rem;
+  color: var(--gray);
+}
+
+.demo-content {
+  display: flex;
+  gap: 2rem;
+  min-height: 500px;
+}
+
+.scenarios-sidebar {
+  width: 300px;
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.scenarios-sidebar h3 {
+  color: var(--primary-blue);
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.scenarios-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.scenario-button {
+  padding: 1rem;
+  background: var(--light-gray);
+  border: 2px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 1rem;
+  transition: all 0.3s;
+  color: var(--dark-gray);
+}
+
+.scenario-button:hover {
+  background: var(--primary-blue);
+  color: var(--white);
+  transform: translateX(5px);
+}
+
+.scenario-button.active {
+  background: var(--primary-blue);
+  color: var(--white);
+  border-color: var(--gold);
+}
+
+.demo-main {
+  flex: 1;
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.demo-response {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.user-question {
+  padding: 1.5rem;
+  background: var(--light-gray);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-blue);
+  font-size: 1.1rem;
+  color: var(--dark-gray);
+}
+
+.user-question strong {
+  color: var(--primary-blue);
+}
+
+.demo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--gray);
+  text-align: center;
+}
+
+.placeholder-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.demo-placeholder h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--dark-gray);
+}
+
+@media (max-width: 768px) {
+  .demo-content {
+    flex-direction: column;
+  }
+
+  .scenarios-sidebar {
+    width: 100%;
+  }
+
+  .scenarios-list {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .scenario-button {
+    white-space: nowrap;
+  }
+}
